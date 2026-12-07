@@ -1,0 +1,35 @@
+# Python virtual environment
+
+venv/
+
+# Environment variables (secret keys)
+
+.env
+
+# Database
+
+*.sqlite3
+
+# Python cache
+
+**pycache**/
+
+# Uploaded files / media
+
+media/
+resumes/
+*.pdf
+*.webm
+
+# Node modules (if any frontend exists)
+
+node_modules/
+
+# VS Code settings
+
+.vscode/
+
+# System files
+
+.DS_Store
+Thumbs.db
